@@ -1,4 +1,4 @@
-name: u
+name: ub
 
 on:
   workflow_dispatch:
